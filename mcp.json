@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "instagram-unfollow": {
+      "command": "node",
+      "args": ["/home/user/ig-llm/dist/index.js"]
+    }
+  }
+}
